@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TPA디자인스튜디오 | 대구 상업공간 · 주거공간 인테리어</title>
+<meta name="description" content="대구 수성구 인테리어 전문 업체 TPA디자인스튜디오. 카페 · 필라테스 · 플라워샵 · 사무실 · 학원 · 베이커리 상업공간과 주거공간 인테리어, 설계부터 시공, A/S까지." />
+<meta name="theme-color" content="#FFFFFF" />
+<link rel="canonical" href="https://thepa-sample.lgt3232.workers.dev/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="TPA디자인스튜디오" />
+<meta property="og:title" content="TPA디자인스튜디오 · 다른 업종, 다른 공간." />
+<meta property="og:description" content="카페, 레스토랑, 필라테스, 학원 등 상가 인테리어 필요하시면 문의 주세요." />
+<meta property="og:url" content="https://thepa-sample.lgt3232.workers.dev/" />
+<meta property="og:image" content="https://thepa-sample.lgt3232.workers.dev/og-tpa.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.png" type="image/png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "TPA디자인스튜디오",
+  "url": "https://thepa-sample.lgt3232.workers.dev/",
+  "image": "https://thepa-sample.lgt3232.workers.dev/og-tpa.jpg",
+  "telephone": "+82-507-1357-1069",
+  "address": { "@type": "PostalAddress", "streetAddress": "달구벌대로528길 15 본관 3층 306호", "addressLocality": "수성구", "addressRegion": "대구광역시", "addressCountry": "KR" },
+  "areaServed": ["대구광역시", "경상북도"],
+  "sameAs": ["https://www.instagram.com/thepa_official", "https://blog.naver.com/thepaarchi", "https://www.youtube.com/channel/UCHmENRIeJX510XJd-AWuySA"]
+}
+</script>
+<link rel="preload" as="font" type="font/woff2" href="tp-pretendard-v01.woff2" crossorigin />
+<script>document.documentElement.className+=' js';</script>
+<style>
+@font-face{ font-family:"TP Display"; font-style:normal; font-weight:500 900; font-display:swap; src:url("tp-archivo-v01.woff2") format("woff2"); }
+@font-face{ font-family:"TP Sans"; font-style:normal; font-weight:300 800; font-display:swap; src:url("tp-pretendard-v01.woff2") format("woff2"); }
+
+/* TPA디자인스튜디오 · "Different Spaces" — 흰 바탕 + 먹색 굵은 산세리프(로고 톤) + 오렌지 하나(사장님 포트폴리오 게시물 #89) */
+:root{
+  --bg:#FFFFFF;
+  --band:#F2F2F2;
+  --ink:#111111;
+  --soft:#5E5E5E;       /* 흰 6.4 · 띠 5.8 */
+  --line:#E2E2E2;
+  --orange:#F15C32;     /* 면 · 선 · 마침표만 (글자색 X) · 먹색 글자 6.0 */
+  --orange-d:#D94B23;
+  --display:"TP Display", "TP Sans", system-ui, sans-serif;
+  --sans:"TP Sans", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --r:2px;
+  --gut:clamp(20px,5vw,64px);
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; }
+body{ margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.75; letter-spacing:-.01em; word-break:keep-all; overflow-wrap:break-word; -webkit-font-smoothing:antialiased; }
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; text-decoration:none; }
+p{ margin:0; }
+h1,h2,h3{ margin:0; }
+button{ font:inherit; color:inherit; }
+.nw{ white-space:nowrap; }
+.wrap{ width:100%; max-width:1240px; margin:0 auto; padding:0 var(--gut); }
+section[id]{ scroll-margin-top:112px; }
+:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
+.skip{ position:absolute; left:-9999px; top:8px; background:var(--ink); color:#fff; padding:8px 12px; z-index:300; }
+.skip:focus{ left:8px; }
+.dot{ color:var(--orange); }
+
+/* 버튼 */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:.8em 1.4em; border:1.5px solid var(--ink); border-radius:var(--r); font-size:.95rem; font-weight:700; transition:background .25s ease, color .25s ease, border-color .25s ease; }
+.btn.or{ background:var(--orange); border-color:var(--orange); color:var(--ink); }
+.btn.line{ background:transparent; color:var(--ink); }
+.btn svg{ width:17px; height:17px; flex:none; }
+@media (hover:hover){ .btn.or:hover{ background:var(--ink); border-color:var(--ink); color:#fff; } .btn.line:hover{ background:var(--ink); color:#fff; } }
+.btns{ display:flex; flex-wrap:wrap; gap:10px; }
+
+/* 헤더 */
+.site-head{ position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); }
+.site-head .bar{ display:flex; align-items:center; justify-content:space-between; gap:16px; height:66px; }
+.logo{ display:inline-flex; align-items:center; gap:10px; white-space:nowrap; line-height:1; }
+.logo img{ width:62px; height:auto; }
+.logo small{ font-size:.8rem; font-weight:600; color:var(--soft); }
+.nav{ display:flex; align-items:center; gap:clamp(16px,2vw,30px); }
+.nav a:not(.btn){ font-family:var(--display); font-weight:600; font-size:.95rem; letter-spacing:.01em; white-space:nowrap; }
+@media (hover:hover){ .nav a:not(.btn):hover{ box-shadow:inset 0 -2px 0 var(--orange); } }
+.nav .btn{ min-height:40px; padding:.45em 1em; font-size:.86rem; white-space:nowrap; }
+.snav{ display:flex; gap:20px; overflow-x:auto; padding:0 var(--gut) 10px; scrollbar-width:none; }
+.snav::-webkit-scrollbar{ display:none; }
+.snav a{ flex:none; font-family:var(--display); font-weight:600; font-size:.95rem; }
+
+/* 히어로 */
+.hero .grid{ display:grid; gap:32px; align-items:end; padding-top:clamp(36px,6vw,80px); }
+.eyebrow{ display:inline-flex; align-items:center; gap:10px; font-family:var(--display); font-size:.82rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; }
+.eyebrow::before{ content:""; width:22px; height:6px; background:var(--orange); }
+.hero h1{ margin-top:18px; font-weight:800; font-size:clamp(3rem,10vw,6.6rem); line-height:1.04; letter-spacing:-.045em; }
+.hero h1 > span{ display:block; }
+.hero .lead{ margin-top:22px; font-size:clamp(1.02rem,2.2vw,1.15rem); font-weight:500; line-height:1.7; max-width:27em; color:var(--soft); text-wrap:balance; }
+.hero .btns{ margin-top:26px; }
+.stage{ position:relative; margin:0; aspect-ratio:4/3; overflow:hidden; border-radius:var(--r); background:var(--band); }
+.stage img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transition:opacity .9s ease; }
+.stage img.on{ opacity:1; }
+.stage .tag{ position:absolute; left:0; bottom:0; display:flex; align-items:baseline; gap:10px; background:var(--bg); padding:12px 18px 10px 0; }
+.stage .tag b{ font-family:var(--display); font-weight:800; font-size:clamp(1.3rem,3vw,1.9rem); line-height:1; letter-spacing:-.02em; }
+.stage .tag span{ font-size:.86rem; font-weight:600; color:var(--soft); }
+.kinds{ list-style:none; margin:clamp(22px,3vw,32px) 0 0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1.5px solid var(--ink); }
+.kinds li{ margin:0; }
+.kinds button{ width:100%; display:grid; gap:0; min-height:52px; padding:12px 12px 12px 0; background:none; border:0; border-bottom:1px solid var(--line); cursor:pointer; text-align:left; }
+.kinds button b{ font-family:var(--display); font-weight:700; font-size:1rem; }
+.kinds button span{ font-size:.82rem; color:var(--soft); }
+.kinds button[aria-pressed="true"]{ box-shadow:inset 0 -3px 0 var(--orange); }
+
+/* 섹션 머리 */
+.sec{ padding:clamp(88px,11vw,136px) 0 0; }
+.band{ background:var(--band); padding-bottom:clamp(88px,11vw,136px); margin-top:clamp(88px,11vw,136px); }
+.head{ display:grid; gap:12px; margin-bottom:clamp(28px,4.5vw,48px); }
+.head .no{ font-family:var(--display); font-size:.82rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--soft); }
+.head h2{ font-family:var(--display); font-weight:800; font-size:clamp(2.4rem,6.4vw,4.4rem); line-height:1; letter-spacing:-.03em; text-wrap:balance; }
+.head p:not([class]){ color:var(--soft); max-width:36em; text-wrap:balance; }
+
+/* 작업 */
+.filters{ display:flex; flex-wrap:wrap; gap:6px; margin-bottom:clamp(22px,3vw,32px); }
+.filters button{ min-height:42px; padding:.4em .85em; border:1.5px solid var(--ink); border-radius:var(--r); background:var(--bg); font-size:.9rem; font-weight:600; cursor:pointer; white-space:nowrap; }
+.filters button[aria-pressed="true"]{ background:var(--ink); color:#fff; }
+@media (hover:hover){ .filters button:hover{ box-shadow:inset 0 -3px 0 var(--orange); } }
+.works{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 10px; }
+.works li{ margin:0; }
+.works li[hidden]{ display:none; }
+.works figure{ margin:0; }
+.works img{ width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:var(--r); }
+.works figcaption{ display:grid; gap:2px; margin-top:12px; }
+.works figcaption b{ font-family:var(--display); font-weight:700; font-size:.76rem; letter-spacing:.12em; text-transform:uppercase; }
+.works figcaption b::before{ content:""; display:inline-block; width:8px; height:8px; margin-right:8px; background:var(--orange); vertical-align:1px; }
+.works figcaption span{ font-size:.88rem; font-weight:600; line-height:1.55; text-wrap:balance; }
+.work-note{ margin-top:24px; font-size:.9rem; color:var(--soft); }
+.work-note a{ text-decoration:underline; text-decoration-color:var(--orange); text-decoration-thickness:2px; text-underline-offset:3px; }
+
+/* 과정 */
+.steps{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:minmax(0,1fr); border-top:1.5px solid var(--ink); counter-reset:s; }
+.steps li{ margin:0; padding:20px 0 22px; border-bottom:1px solid var(--line); display:grid; grid-template-columns:56px 1fr; gap:4px 12px; align-items:baseline; }
+.steps .n{ grid-row:span 2; font-family:var(--display); font-weight:800; font-size:1.7rem; line-height:1; }
+.steps .n::after{ content:"."; color:var(--orange); }
+.steps h3{ font-family:var(--display); font-weight:700; font-size:1.25rem; line-height:1.2; letter-spacing:-.01em; }
+.steps p{ font-weight:600; color:var(--soft); }
+.plan{ margin:clamp(28px,4vw,44px) 0 0; }
+.plan img{ width:100%; aspect-ratio:16/10; object-fit:contain; background:var(--bg); border:1px solid var(--line); border-radius:var(--r); }
+.plan figcaption, .site figcaption{ margin-top:8px; font-size:.84rem; color:var(--soft); }
+.site{ margin:clamp(40px,5vw,60px) 0 0; }
+.site .strip{ list-style:none; margin:0; padding:0 0 6px; display:grid; grid-auto-flow:column; grid-auto-columns:minmax(200px,1fr); gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; }
+.site .strip li{ margin:0; scroll-snap-align:start; }
+.site .strip img{ width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:var(--r); filter:grayscale(.15); }
+
+/* 스튜디오 */
+.studio{ display:grid; gap:32px; }
+.studio .say{ font-size:clamp(1.25rem,3vw,1.7rem); font-weight:700; line-height:1.5; letter-spacing:-.025em; text-wrap:balance; }
+.points{ list-style:none; margin:24px 0 0; padding:0; border-top:1.5px solid var(--ink); }
+.points li{ padding:14px 0 14px 22px; border-bottom:1px solid #D6D6D6; position:relative; font-weight:600; }
+.points li::before{ content:""; position:absolute; left:0; top:1.5em; width:10px; height:3px; background:var(--orange); }
+.svc{ margin:0; border-top:1.5px solid var(--ink); }
+.svc .row{ display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding:15px 0; border-bottom:1px solid #D6D6D6; }
+.svc dt{ font-weight:700; }
+.svc dd{ margin:0; font-family:var(--display); font-weight:600; font-size:.8rem; letter-spacing:.12em; text-transform:uppercase; color:var(--soft); white-space:nowrap; }
+.svc-h{ font-family:var(--display); font-weight:700; font-size:.82rem; letter-spacing:.14em; text-transform:uppercase; margin-bottom:12px; }
+
+/* 문의 · 오시는 길 */
+.contact{ display:grid; gap:32px; align-items:start; }
+.big-tel{ display:inline-block; margin-top:4px; font-family:var(--display); font-weight:800; font-size:clamp(2rem,6vw,3.4rem); line-height:1.1; letter-spacing:-.02em; box-shadow:inset 0 -.22em 0 var(--orange); }
+.contact .btns{ margin-top:24px; }
+.info{ margin:0; border-top:1.5px solid var(--ink); }
+.info .row{ display:grid; grid-template-columns:84px 1fr; gap:12px; padding:14px 0; border-bottom:1px solid var(--line); align-items:baseline; }
+.info dt{ font-family:var(--display); font-weight:700; font-size:.82rem; letter-spacing:.1em; text-transform:uppercase; }
+.info dd{ margin:0; text-wrap:balance; }
+.info dd small{ display:block; margin-top:2px; font-size:.9rem; color:var(--soft); }
+.info dd a{ text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:3px; }
+.mapframe{ width:100%; aspect-ratio:16/9; border:0; display:block; background:var(--band); border-radius:var(--r); margin-top:clamp(28px,4vw,40px); }
+.bye{ margin-top:22px; font-weight:600; }
+
+/* 푸터 */
+.foot{ margin-top:clamp(90px,12vw,140px); border-top:1.5px solid var(--ink); padding:40px 0 120px; font-size:.86rem; color:var(--soft); }
+.foot .wrap{ display:grid; gap:6px; }
+.foot .logo{ margin-bottom:10px; }
+.foot a{ text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:3px; }
+
+/* 하단 바 */
+.quick{ position:fixed; left:0; right:0; bottom:0; z-index:60; display:grid; grid-template-columns:1.4fr 1fr 1fr; background:var(--ink); padding-bottom:env(safe-area-inset-bottom); }
+.quick a{ color:#fff; text-align:center; padding:16px 6px; font-size:.92rem; font-weight:700; border-left:1px solid #333; }
+.quick a:first-child{ border-left:0; background:var(--orange); color:var(--ink); }
+.quick :focus-visible{ outline-color:#fff; outline-offset:-4px; }
+
+/* 리빌 */
+.js .reveal{ opacity:0; transform:translateY(28px); transition:opacity .9s cubic-bezier(.22,.61,.36,1), transform .9s cubic-bezier(.22,.61,.36,1); transition-delay:var(--d,0s); }
+.js .reveal.is-in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s ease; } .stage img{ transition:opacity .4s ease; } }
+@media print{ .js .reveal{ opacity:1; transform:none; } }
+
+@media (min-width:600px){
+  .works{ gap:28px 16px; }
+  .works figcaption span{ font-size:1rem; }
+  .kinds{ grid-template-columns:repeat(6,minmax(0,1fr)); }
+}
+@media (min-width:900px){
+  section[id]{ scroll-margin-top:78px; }
+  .snav{ display:none; }
+  .hero .grid{ grid-template-columns:.92fr 1.08fr; gap:clamp(40px,5vw,72px); }
+  .works{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:36px 20px; }
+  .steps{ grid-template-columns:repeat(4,minmax(0,1fr)); border-top:0; gap:0 20px; }
+  .steps li{ border-top:1.5px solid var(--ink); grid-template-columns:1fr; padding-top:18px; }
+  .steps .n{ grid-row:auto; margin-bottom:14px; }
+  .process-row{ display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(40px,5vw,72px); align-items:end; margin-top:clamp(32px,4vw,48px); }
+  .process-row .plan, .process-row .site{ margin:0; }
+  .site .strip{ grid-auto-flow:row; grid-template-columns:repeat(3,minmax(0,1fr)); grid-auto-columns:auto; overflow:visible; }
+  .studio{ grid-template-columns:1.1fr .9fr; gap:clamp(40px,6vw,88px); align-items:start; }
+  .contact{ grid-template-columns:.9fr 1.1fr; gap:clamp(40px,6vw,88px); }
+  .foot{ padding-bottom:44px; }
+  .quick{ display:none; }
+}
+@media (max-width:899.98px){ .nav a:not(.btn){ display:none; } }
+@media (max-width:399.98px){ .site-head .logo small{ display:none; } .snav{ gap:16px; } .kinds button b{ font-size:.92rem; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+</svg>
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="TPA디자인스튜디오 처음으로"><img src="tp-logo.png" alt="TPA" width="266" height="96" /><small>디자인스튜디오</small></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#works">Works</a><a href="#process">Process</a><a href="#studio">Studio</a><a href="#contact">Contact</a>
+      <a class="btn or" href="tel:050713571069">전화 상담</a>
+    </nav>
+  </div>
+  <nav class="snav" aria-label="섹션 바로가기">
+    <a href="#works">Works</a><a href="#process">Process</a><a href="#studio">Studio</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="reveal">
+          <p class="eyebrow">TPA Portfolio · Daegu</p>
+          <h1 id="hero-h"><span>다른 업종,</span><span>다른 공간<span class="dot">.</span></span></h1>
+          <p class="lead">카페, 레스토랑, 필라테스, 학원 등 상가 인테리어 필요하시면 문의 주세요.</p>
+          <div class="btns">
+            <a class="btn or" href="tel:050713571069"><svg aria-hidden="true"><use href="#i-phone"/></svg>전화 상담</a>
+            <a class="btn line" href="#works">작업 보기</a>
+          </div>
+        </div>
+        <figure class="stage reveal">
+          <img class="on" src="tp-cafe1.webp" alt="우드 바닥과 가죽 소파가 놓인 내추럴 카페" width="1200" height="900" fetchpriority="high" data-k="cafe" />
+          <img loading="lazy" src="tp-pilates1.webp" alt="리포머 기구가 나란히 놓인 밝은 필라테스 공간" width="1200" height="900" data-k="pilates" />
+          <img loading="lazy" src="tp-flower1.webp" alt="올리브 그린 수납장과 흰 작업대가 있는 플라워샵" width="1200" height="900" data-k="flower" />
+          <img loading="lazy" src="tp-office1.webp" alt="유리 파티션으로 나눈 사무실 회의실" width="1200" height="900" data-k="office" />
+          <img loading="lazy" src="tp-academy1.webp" alt="칠판 앞에 책상이 줄지어 놓인 강의실" width="1200" height="900" data-k="academy" />
+          <img loading="lazy" src="tp-bakery1.webp" alt="유리 진열대에 빵이 놓인 베이커리 매장" width="1200" height="900" data-k="bakery" />
+          <figcaption class="tag"><b id="stage-en">Cafe</b><span id="stage-ko">카페</span></figcaption>
+        </figure>
+      </div>
+      <ul class="kinds reveal" aria-label="업종별 공간 보기">
+        <li><button type="button" aria-pressed="true" data-k="cafe"><b>Cafe</b><span>카페</span></button></li>
+        <li><button type="button" aria-pressed="false" data-k="pilates"><b>Pilates</b><span>필라테스</span></button></li>
+        <li><button type="button" aria-pressed="false" data-k="flower"><b>Flower</b><span>플라워</span></button></li>
+        <li><button type="button" aria-pressed="false" data-k="office"><b>Office</b><span>사무실</span></button></li>
+        <li><button type="button" aria-pressed="false" data-k="academy"><b>Academy</b><span>학원</span></button></li>
+        <li><button type="button" aria-pressed="false" data-k="bakery"><b>Bakery</b><span>베이커리</span></button></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="works" aria-labelledby="works-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">01 · Works</p>
+        <h2 id="works-h">Different spaces<span class="dot">.</span></h2>
+      </div>
+      <div class="filters reveal" role="group" aria-label="업종 고르기">
+        <button type="button" aria-pressed="true" data-f="all">전체</button>
+        <button type="button" aria-pressed="false" data-f="cafe">카페</button>
+        <button type="button" aria-pressed="false" data-f="pilates">필라테스</button>
+        <button type="button" aria-pressed="false" data-f="flower">플라워</button>
+        <button type="button" aria-pressed="false" data-f="office">사무실</button>
+        <button type="button" aria-pressed="false" data-f="academy">학원</button>
+        <button type="button" aria-pressed="false" data-f="bakery">베이커리</button>
+      </div>
+      <ul class="works">
+        <li class="reveal" data-k="cafe"><figure><img loading="lazy" src="tp-cafe1.webp" alt="우드 바닥과 가죽 소파가 놓인 내추럴 카페" width="1200" height="900" /><figcaption><b>Cafe</b><span>따뜻한 우드와 노출 질감이 어우러진 내추럴 카페 공간</span></figcaption></figure></li>
+        <li class="reveal" data-k="pilates"><figure><img loading="lazy" src="tp-pilates1.webp" alt="리포머 기구가 나란히 놓인 밝은 필라테스 공간" width="1200" height="900" /><figcaption><b>Pilates</b><span>밝고 안정적인 무드로 완성한 필라테스 공간</span></figcaption></figure></li>
+        <li class="reveal" data-k="flower"><figure><img loading="lazy" src="tp-flower1.webp" alt="올리브 그린 수납장과 흰 작업대가 있는 플라워샵" width="1200" height="900" /><figcaption><b>Flower</b><span>올리브 그린 컬러를 중심으로 완성한 클래식 플라워샵</span></figcaption></figure></li>
+        <li class="reveal" data-k="office"><figure><img loading="lazy" src="tp-office1.webp" alt="유리 파티션으로 나눈 사무실 회의실" width="1200" height="900" /><figcaption><b>Office</b><span>우드와 유리 파티션으로 완성한 법률사무소 공간</span></figcaption></figure></li>
+        <li class="reveal" data-k="pilates"><figure><img loading="lazy" src="tp-pilates4.webp" alt="파스텔 톤 해먹이 걸린 플라잉요가 공간" width="1200" height="900" /><figcaption><b>Flying yoga</b><span>곡선과 파스텔 톤으로 완성한 플라잉요가 인테리어</span></figcaption></figure></li>
+        <li class="reveal" data-k="academy"><figure><img loading="lazy" src="tp-academy1.webp" alt="칠판 앞에 책상이 줄지어 놓인 강의실" width="1200" height="900" /><figcaption><b>Academy</b></figcaption></figure></li>
+        <li class="reveal" data-k="bakery"><figure><img loading="lazy" src="tp-bakery1.webp" alt="유리 진열대에 빵이 놓인 베이커리 매장" width="1200" height="900" /><figcaption><b>Bakery</b></figcaption></figure></li>
+        <li class="reveal" data-k="cafe"><figure><img loading="lazy" src="tp-cafe2.webp" alt="창가 쪽으로 길게 이어진 카페 좌석" width="1200" height="900" /><figcaption><b>Cafe</b></figcaption></figure></li>
+        <li class="reveal" data-k="pilates"><figure><img loading="lazy" src="tp-pilates2.webp" alt="거울 벽 앞에 기구가 놓인 필라테스 공간" width="1200" height="900" /><figcaption><b>Pilates</b></figcaption></figure></li>
+        <li class="reveal" data-k="office"><figure><img loading="lazy" src="tp-office2.webp" alt="흰 가구와 유리 칸막이가 있는 사무 공간" width="1200" height="900" /><figcaption><b>Office</b></figcaption></figure></li>
+        <li class="reveal" data-k="flower"><figure><img loading="lazy" src="tp-flower2.webp" alt="펜던트 조명 아래 그린 수납장이 있는 매장" width="1200" height="900" /><figcaption><b>Flower</b></figcaption></figure></li>
+        <li class="reveal" data-k="academy"><figure><img loading="lazy" src="tp-academy2.webp" alt="빨간 책장과 안내 데스크가 있는 학원 입구" width="1200" height="900" /><figcaption><b>Academy</b></figcaption></figure></li>
+        <li class="reveal" data-k="cafe"><figure><img loading="lazy" src="tp-cafe3.webp" alt="우드 카운터가 있는 카페 주방 쪽" width="1200" height="900" /><figcaption><b>Cafe</b></figcaption></figure></li>
+        <li class="reveal" data-k="bakery"><figure><img loading="lazy" src="tp-bakery2.webp" alt="빵집 입간판이 보이는 매장 입구" width="1200" height="900" /><figcaption><b>Bakery</b></figcaption></figure></li>
+        <li class="reveal" data-k="office"><figure><img loading="lazy" src="tp-office3.webp" alt="간접 조명이 들어간 안내 데스크" width="1200" height="900" /><figcaption><b>Office</b></figcaption></figure></li>
+        <li class="reveal" data-k="pilates"><figure><img loading="lazy" src="tp-pilates3.webp" alt="수납 선반과 기구가 놓인 필라테스 공간" width="1200" height="900" /><figcaption><b>Pilates</b></figcaption></figure></li>
+        <li class="reveal" data-k="flower"><figure><img loading="lazy" src="tp-flower3.webp" alt="그린 선반과 펜던트 조명 클로즈업" width="1200" height="900" /><figcaption><b>Flower</b></figcaption></figure></li>
+        <li class="reveal" data-k="academy"><figure><img loading="lazy" src="tp-academy3.webp" alt="창가에 칸막이 책상이 놓인 자습 공간" width="1200" height="900" /><figcaption><b>Academy</b></figcaption></figure></li>
+      </ul>
+      <p class="work-note reveal">더 많은 현장은 <a href="https://www.instagram.com/thepa_official" target="_blank" rel="noopener">인스타그램 @thepa_official</a>과 <a href="https://blog.naver.com/thepaarchi" target="_blank" rel="noopener">블로그</a>에서 <span class="nw">볼 수 있어요.</span></p>
+    </div>
+  </section>
+
+  <section class="sec band" id="process" aria-labelledby="process-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">02 · Process</p>
+        <h2 id="process-h">Plan to A/S<span class="dot">.</span></h2>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><span class="n">01</span><h3>Consulting</h3><p>공간 / 컨셉컨설팅</p></li>
+        <li class="reveal"><span class="n">02</span><h3>Modeling</h3><p>2D/3D 모델링</p></li>
+        <li class="reveal"><span class="n">03</span><h3>Construction</h3><p>시공</p></li>
+        <li class="reveal"><span class="n">04</span><h3>After service</h3><p>A/S</p></li>
+      </ol>
+      <div class="process-row">
+        <figure class="plan reveal">
+          <img loading="lazy" src="tp-site1.webp" alt="매장 배치를 위에서 내려다본 3D 모델링" width="900" height="563" />
+          <figcaption>Modeling · 3D 배치</figcaption>
+        </figure>
+        <figure class="site reveal">
+          <ul class="strip" aria-label="시공 현장 사진">
+            <li><img loading="lazy" src="tp-site2.webp" alt="천장을 철거한 시공 전 현장" width="900" height="900" /></li>
+            <li><img loading="lazy" src="tp-site3.webp" alt="목재를 쌓아 둔 목공 현장" width="900" height="900" /></li>
+            <li><img loading="lazy" src="tp-site4.webp" alt="유리 파티션 틀을 세운 현장" width="900" height="900" /></li>
+            <li><img loading="lazy" src="tp-site5.webp" alt="조명 사인을 다는 시공 장면" width="900" height="900" /></li>
+            <li><img loading="lazy" src="tp-site6.webp" alt="우드 패널 벽을 세우는 현장" width="900" height="900" /></li>
+            <li><img loading="lazy" src="tp-site7.webp" alt="큰 창이 있는 공간의 시공 현장" width="900" height="900" /></li>
+          </ul>
+          <figcaption>On site · 시공 현장</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="studio" aria-labelledby="studio-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">03 · Studio</p>
+        <h2 id="studio-h">Design &amp; build<span class="dot">.</span></h2>
+      </div>
+      <div class="studio">
+        <div class="reveal">
+          <p class="say">대구 인테리어 전문 업체 TPA디자인스튜디오입니다. 직접 설계부터 시공, A/S까지 책임지고 진행합니다.</p>
+          <ul class="points">
+            <li>대구 전지역 &amp; 경북 일부 지역 출장 가능</li>
+            <li>상업공간 주거공간 전담 디자이너 배치</li>
+            <li>최신 트렌드를 반영한 감각적인 디자인</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <p class="svc-h">Services</p>
+          <dl class="svc">
+            <div class="row"><dt>공간 / 컨셉컨설팅</dt><dd>Consulting</dd></div>
+            <div class="row"><dt>2D/3D 모델링</dt><dd>Modeling</dd></div>
+            <div class="row"><dt>상업공간 인테리어</dt><dd>Commercial</dd></div>
+            <div class="row"><dt>주거공간 인테리어</dt><dd>Residential</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="contact">
+        <div class="reveal">
+          <div class="head">
+            <p class="no">04 · Contact</p>
+            <h2 id="contact-h">Let’s talk<span class="dot">.</span></h2>
+          </div>
+          <a class="big-tel" href="tel:050713571069">0507-1357-1069</a>
+          <div class="btns">
+            <a class="btn or" href="tel:050713571069"><svg aria-hidden="true"><use href="#i-phone"/></svg>전화 상담</a>
+            <a class="btn line" href="https://m.place.naver.com/place/1798271065/home" target="_blank" rel="noopener">네이버 플레이스</a>
+          </div>
+          <p class="bye">TPA디자인스튜디오가 <span class="nw">함께하겠습니다 :)</span></p>
+        </div>
+        <div class="reveal">
+          <dl class="info">
+            <div class="row"><dt>Address</dt><dd>대구 수성구 달구벌대로528길 15 <span class="nw">본관 3층 306호</span><small>수성대학교 안쪽으로 끝까지 들어오셔서 본관 3층으로 오시면 됩니다.</small></dd></div>
+            <div class="row"><dt>Subway</dt><dd>담티역 2번 출구에서 <span class="nw">877m</span></dd></div>
+            <div class="row"><dt>Hours</dt><dd>24시간 영업 · 연중무휴</dd></div>
+            <div class="row"><dt>Service</dt><dd>방문접수/출장, 예약, 주차</dd></div>
+            <div class="row"><dt>SNS</dt><dd><a href="https://www.instagram.com/thepa_official" target="_blank" rel="noopener">인스타그램</a> · <a href="https://blog.naver.com/thepaarchi" target="_blank" rel="noopener">블로그</a> · <a href="https://www.youtube.com/channel/UCHmENRIeJX510XJd-AWuySA" target="_blank" rel="noopener">유튜브</a></dd></div>
+          </dl>
+          <div class="btns" style="margin-top:22px">
+            <a class="btn line" href="https://map.naver.com/p/entry/place/1798271065" target="_blank" rel="noopener">네이버 지도</a>
+          </div>
+          <iframe class="mapframe" src="https://www.google.com/maps?q=%EB%8C%80%EA%B5%AC%20%EC%88%98%EC%84%B1%EA%B5%AC%20%EB%8B%AC%EA%B5%AC%EB%B2%8C%EB%8C%80%EB%A1%9C528%EA%B8%B8%2015&amp;z=16&amp;output=embed" title="TPA디자인스튜디오 위치 지도 · 대구 수성구 달구벌대로528길 15" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="logo"><img loading="lazy" src="tp-logo.png" alt="TPA" width="266" height="96" /><small>디자인스튜디오</small></p>
+    <p>TPA디자인스튜디오 · 대구 수성구 달구벌대로528길 15 <span class="nw">본관 3층 306호</span> · <a href="tel:050713571069">0507-1357-1069</a></p>
+    <p><span class="nw"><a href="https://m.place.naver.com/place/1798271065/home" target="_blank" rel="noopener">네이버 플레이스</a></span> · <span class="nw"><a href="https://www.instagram.com/thepa_official" target="_blank" rel="noopener">@thepa_official</a></span></p>
+    <p>© TPA Design Studio</p>
+  </div>
+</footer>
+
+<nav class="quick" aria-label="빠른 연락">
+  <a href="tel:050713571069">전화 상담</a>
+  <a href="#works">작업 보기</a>
+  <a href="https://map.naver.com/p/entry/place/1798271065" target="_blank" rel="noopener">길찾기</a>
+</nav>
+
+<script>
+(function(){
+  /* 리빌 · 안전망은 화면에 들어온 것만(숨긴 탭 · IO 없음이면 전부) · 스크롤로 지나친 것 켜기 · 다 켜지면 감시 해제 */
+  var items=[].slice.call(document.querySelectorAll('.reveal'));
+  var show=function(el){ el.classList.add('is-in'); };
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } }); }, {threshold:.06});
+    items.forEach(function(el){ io.observe(el); });
+  } else { items.forEach(show); }
+  setTimeout(function(){
+    if(!('IntersectionObserver' in window) || document.visibilityState==='hidden'){ items.forEach(show); return; }
+    items.forEach(function(el){ if(el.getBoundingClientRect().top < window.innerHeight){ show(el); } });
+  }, 2400);
+  var tk=false;
+  function onScroll(){ if(tk) return; tk=true; requestAnimationFrame(function(){ tk=false; var left=0; items.forEach(function(el){ if(el.classList.contains('is-in')) return; if(el.offsetParent!==null && el.getBoundingClientRect().top < window.innerHeight){ show(el); } else { left++; } }); if(!left){ window.removeEventListener('scroll',onScroll); } }); }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  [].slice.call(document.querySelectorAll('.works, .steps')).forEach(function(g){
+    [].slice.call(g.querySelectorAll('.reveal')).forEach(function(el,i){ el.style.setProperty('--d', (i%3)*0.1+'s'); });
+  });
+
+  /* 히어로 업종 넘김 · setInterval · 버튼을 누르면 자동 넘김 멈춤 */
+  var names={cafe:['Cafe','카페'],pilates:['Pilates','필라테스'],flower:['Flower','플라워'],office:['Office','사무실'],academy:['Academy','학원'],bakery:['Bakery','베이커리']};
+  var order=['cafe','pilates','flower','office','academy','bakery'];
+  var imgs=[].slice.call(document.querySelectorAll('.stage img'));
+  var kbtn=[].slice.call(document.querySelectorAll('.kinds button'));
+  var en=document.getElementById('stage-en'), ko=document.getElementById('stage-ko');
+  var cur=0, timer=null;
+  function go(k){
+    cur=order.indexOf(k);
+    imgs.forEach(function(im){ im.classList.toggle('on', im.getAttribute('data-k')===k); });
+    kbtn.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-k')===k ? 'true' : 'false'); });
+    en.textContent=names[k][0]; ko.textContent=names[k][1];
+  }
+  timer=setInterval(function(){ if(document.visibilityState==='hidden') return; go(order[(cur+1)%order.length]); }, 3600);
+  kbtn.forEach(function(b){ b.addEventListener('click',function(){ if(timer){ clearInterval(timer); timer=null; } go(b.getAttribute('data-k')); }); });
+
+  /* 작업 필터 */
+  var fbtn=[].slice.call(document.querySelectorAll('.filters button'));
+  var works=[].slice.call(document.querySelectorAll('.works li'));
+  fbtn.forEach(function(b){ b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');
+    fbtn.forEach(function(x){ x.setAttribute('aria-pressed', x===b ? 'true' : 'false'); });
+    works.forEach(function(li){ var on=(f==='all' || li.getAttribute('data-k')===f); li.hidden=!on; if(on){ li.style.setProperty('--d','0s'); show(li); } });
+  }); });
+
+  /* 앵커 이동(R-25) */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var id=a.getAttribute('href'); if(id.length<2) return;
+    var el=document.querySelector(id); if(!el) return;
+    e.preventDefault();
+    var head=document.querySelector('.site-head'); var off=(head ? head.getBoundingClientRect().height : 0)+10;
+    var y0=window.pageYOffset, y1=(id==='#top') ? 0 : Math.max(0, el.getBoundingClientRect().top+y0-off);
+    var dur=650, s0=null, done=false;
+    function ease(p){ return p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+    function stop(){ done=true; window.removeEventListener('wheel',stop); window.removeEventListener('touchstart',stop); }
+    function finish(){ stop(); if(id!=='#top'){ if(!el.hasAttribute('tabindex')){ el.setAttribute('tabindex','-1'); } el.focus({preventScroll:true}); } }
+    window.addEventListener('wheel',stop,{passive:true}); window.addEventListener('touchstart',stop,{passive:true});
+    function step(ts){ if(done) return; if(s0===null) s0=ts; var p=Math.min((ts-s0)/dur,1); window.scrollTo(0, y0+(y1-y0)*ease(p)); if(p<1){ requestAnimationFrame(step); } else { finish(); } }
+    requestAnimationFrame(step);
+    setTimeout(function(){ if(!done){ window.scrollTo(0,y1); finish(); } }, dur+300);
+    if(history.pushState){ history.pushState(null,'',id); }
+  });
+})();
+</script>
+</body>
+</html>
