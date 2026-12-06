@@ -31,11 +31,11 @@
   "sameAs": ["https://www.instagram.com/thepa_official", "https://blog.naver.com/thepaarchi", "https://www.youtube.com/channel/UCHmENRIeJX510XJd-AWuySA"]
 }
 </script>
-<link rel="preload" as="font" type="font/woff2" href="tp-pretendard-v02.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="tp-pretendard-v03.woff2" crossorigin />
 <script>document.documentElement.className+=' js';</script>
 <style>
 @font-face{ font-family:"TP Display"; font-style:normal; font-weight:200 700; font-display:swap; src:url("tp-intertight-v01.woff2") format("woff2"); }
-@font-face{ font-family:"TP Sans"; font-style:normal; font-weight:300 800; font-display:swap; src:url("tp-pretendard-v02.woff2") format("woff2"); }
+@font-face{ font-family:"TP Sans"; font-style:normal; font-weight:300 800; font-display:swap; src:url("tp-pretendard-v03.woff2") format("woff2"); }
 
 /* TPA디자인스튜디오 · "Different Spaces" — 블랙 앤 화이트(v0.1.1) · 제목은 가는 산세리프(Inter Tight 300) */
 :root{
@@ -166,6 +166,9 @@ section[id]{ scroll-margin-top:112px; }
 .yt .play{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:84px; height:60px; border:1.5px solid #fff; border-radius:var(--r); z-index:2; display:grid; place-items:center; transition:background .25s ease; }
 .yt .play::after{ content:""; border-left:18px solid #fff; border-top:11px solid transparent; border-bottom:11px solid transparent; margin-left:5px; }
 @media (hover:hover){ .yt:hover .play{ background:rgba(255,255,255,.16); } }
+.yt-sound{ position:absolute; left:14px; bottom:14px; z-index:4; display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:.5em 1em; background:#fff; color:var(--ink); border:1.5px solid var(--ink); border-radius:var(--r); font-size:.88rem; font-weight:700; cursor:pointer; }
+.yt-sound svg{ width:16px; height:16px; }
+@media (hover:hover){ .yt-sound:hover{ background:var(--ink); color:#fff; } }
 .yt-cap{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 16px; margin-top:12px; font-size:.9rem; color:var(--soft); }
 .yt-cap b{ color:var(--ink); font-weight:600; }
 .yt-cap a{ text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:3px; }
@@ -302,6 +305,7 @@ section[id]{ scroll-margin-top:112px; }
         <button type="button" aria-pressed="false" data-f="office">사무실</button>
         <button type="button" aria-pressed="false" data-f="academy">학원</button>
         <button type="button" aria-pressed="false" data-f="bakery">베이커리</button>
+        <button type="button" aria-pressed="false" data-f="home">주거</button>
       </div>
       <ul class="works">
         <li class="reveal" data-k="cafe"><figure><img loading="lazy" src="tp-cafe1.webp" alt="우드 바닥과 가죽 소파가 놓인 내추럴 카페" width="1200" height="900" /><figcaption><b>Cafe</b><span>따뜻한 우드와 노출 질감이 어우러진 내추럴 카페 공간</span></figcaption></figure></li>
@@ -311,6 +315,7 @@ section[id]{ scroll-margin-top:112px; }
         <li class="reveal" data-k="pilates"><figure><img loading="lazy" src="tp-pilates4.webp" alt="파스텔 톤 해먹이 걸린 플라잉요가 공간" width="1200" height="900" /><figcaption><b>Flying yoga</b><span>곡선과 파스텔 톤으로 완성한 플라잉요가 인테리어</span></figcaption></figure></li>
         <li class="reveal" data-k="academy"><figure><img loading="lazy" src="tp-academy1.webp" alt="칠판 앞에 책상이 줄지어 놓인 강의실" width="1200" height="900" /><figcaption><b>Academy</b></figcaption></figure></li>
         <li class="reveal" data-k="bakery"><figure><img loading="lazy" src="tp-bakery1.webp" alt="유리 진열대에 빵이 놓인 베이커리 매장" width="1200" height="900" /><figcaption><b>Bakery</b></figcaption></figure></li>
+        <li class="reveal" data-k="home"><figure><img loading="lazy" src="tp-home1.webp" alt="흰 상부장과 회색 하부장으로 맞춘 아파트 주방" width="1080" height="810" /><figcaption><b>Home</b></figcaption></figure></li>
         <li class="reveal" data-k="cafe"><figure><img loading="lazy" src="tp-cafe2.webp" alt="창가 쪽으로 길게 이어진 카페 좌석" width="1200" height="900" /><figcaption><b>Cafe</b></figcaption></figure></li>
         <li class="reveal" data-k="pilates"><figure><img loading="lazy" src="tp-pilates2.webp" alt="거울 벽 앞에 기구가 놓인 필라테스 공간" width="1200" height="900" /><figcaption><b>Pilates</b></figcaption></figure></li>
         <li class="reveal" data-k="office"><figure><img loading="lazy" src="tp-office2.webp" alt="흰 가구와 유리 칸막이가 있는 사무 공간" width="1200" height="900" /><figcaption><b>Office</b></figcaption></figure></li>
@@ -319,11 +324,10 @@ section[id]{ scroll-margin-top:112px; }
         <li class="reveal" data-k="cafe"><figure><img loading="lazy" src="tp-cafe3.webp" alt="우드 카운터가 있는 카페 주방 쪽" width="1200" height="900" /><figcaption><b>Cafe</b></figcaption></figure></li>
         <li class="reveal" data-k="bakery"><figure><img loading="lazy" src="tp-bakery2.webp" alt="빵집 입간판이 보이는 매장 입구" width="1200" height="900" /><figcaption><b>Bakery</b></figcaption></figure></li>
         <li class="reveal" data-k="office"><figure><img loading="lazy" src="tp-office3.webp" alt="간접 조명이 들어간 안내 데스크" width="1200" height="900" /><figcaption><b>Office</b></figcaption></figure></li>
-        <li class="reveal" data-k="pilates"><figure><img loading="lazy" src="tp-pilates3.webp" alt="수납 선반과 기구가 놓인 필라테스 공간" width="1200" height="900" /><figcaption><b>Pilates</b></figcaption></figure></li>
         <li class="reveal" data-k="flower"><figure><img loading="lazy" src="tp-flower3.webp" alt="그린 선반과 펜던트 조명 클로즈업" width="1200" height="900" /><figcaption><b>Flower</b></figcaption></figure></li>
         <li class="reveal" data-k="academy"><figure><img loading="lazy" src="tp-academy3.webp" alt="창가에 칸막이 책상이 놓인 자습 공간" width="1200" height="900" /><figcaption><b>Academy</b></figcaption></figure></li>
       </ul>
-      <p class="work-note reveal">더 많은 현장은 <a href="https://www.instagram.com/thepa_official" target="_blank" rel="noopener">인스타그램 @thepa_official</a>과 <a href="https://blog.naver.com/thepaarchi" target="_blank" rel="noopener">블로그</a>에서 <span class="nw">볼 수 있어요.</span></p>
+      <p class="work-note reveal">더 많은 현장은 <a href="https://www.instagram.com/thepa_official" target="_blank" rel="noopener">인스타그램 @thepa_official</a> · <a href="https://www.instagram.com/tpa_inthehome" target="_blank" rel="noopener">@tpa_inthehome</a>과 <a href="https://blog.naver.com/thepaarchi" target="_blank" rel="noopener">블로그</a>에서 <span class="nw">볼 수 있어요.</span></p>
     </div>
   </section>
 
@@ -331,13 +335,13 @@ section[id]{ scroll-margin-top:112px; }
     <div class="wrap">
       <div class="head reveal">
         <p class="no">02 · Process</p>
-        <h2 id="process-h">Plan to A/S</h2>
+        <h2 id="process-h">Plan to <span class="nw">A/S</span></h2>
       </div>
       <ol class="steps">
         <li class="reveal"><span class="n">01</span><h3>Consulting</h3><p>공간 / 컨셉컨설팅</p></li>
-        <li class="reveal"><span class="n">02</span><h3>Modeling</h3><p>2D/3D 모델링</p></li>
+        <li class="reveal"><span class="n">02</span><h3>Modeling</h3><p><span class="nw">2D/3D</span> 모델링</p></li>
         <li class="reveal"><span class="n">03</span><h3>Construction</h3><p>시공</p></li>
-        <li class="reveal"><span class="n">04</span><h3>After service</h3><p>A/S</p></li>
+        <li class="reveal"><span class="n">04</span><h3>After service</h3><p><span class="nw">A/S</span></p></li>
       </ol>
       <div class="process-row">
         <figure class="plan reveal">
@@ -349,7 +353,7 @@ section[id]{ scroll-margin-top:112px; }
             <li><img loading="lazy" src="tp-site2.webp" alt="천장을 철거한 시공 전 현장" width="900" height="900" /></li>
             <li><img loading="lazy" src="tp-site3.webp" alt="목재를 쌓아 둔 목공 현장" width="900" height="900" /></li>
             <li><img loading="lazy" src="tp-site4.webp" alt="유리 파티션 틀을 세운 현장" width="900" height="900" /></li>
-            <li><img loading="lazy" src="tp-site5.webp" alt="조명 사인을 다는 시공 장면" width="900" height="900" /></li>
+            <li><img loading="lazy" src="tp-site8.webp" alt="목재 마감재와 몰딩을 들여놓은 시공 현장" width="900" height="900" /></li>
             <li><img loading="lazy" src="tp-site6.webp" alt="우드 패널 벽을 세우는 현장" width="900" height="900" /></li>
             <li><img loading="lazy" src="tp-site7.webp" alt="큰 창이 있는 공간의 시공 현장" width="900" height="900" /></li>
           </ul>
@@ -367,7 +371,7 @@ section[id]{ scroll-margin-top:112px; }
       </div>
       <div class="studio">
         <div class="reveal">
-          <p class="say">대구 인테리어 전문 업체 TPA디자인스튜디오입니다. 직접 설계부터 시공, A/S까지 책임지고 진행합니다.</p>
+          <p class="say">대구 인테리어 전문 업체 TPA디자인스튜디오입니다. 직접 설계부터 시공, <span class="nw">A/S까지</span> 책임지고 진행합니다.</p>
           <ul class="points">
             <li>대구 전지역 &amp; 경북 일부 지역 출장 가능</li>
             <li>상업공간 주거공간 전담 디자이너 배치</li>
@@ -378,7 +382,7 @@ section[id]{ scroll-margin-top:112px; }
           <p class="svc-h">Services</p>
           <dl class="svc">
             <div class="row"><dt>공간 / 컨셉컨설팅</dt><dd>Consulting</dd></div>
-            <div class="row"><dt>2D/3D 모델링</dt><dd>Modeling</dd></div>
+            <div class="row"><dt><span class="nw">2D/3D</span> 모델링</dt><dd>Modeling</dd></div>
             <div class="row"><dt>상업공간 인테리어</dt><dd>Commercial</dd></div>
             <div class="row"><dt>주거공간 인테리어</dt><dd>Residential</dd></div>
           </dl>
@@ -429,7 +433,7 @@ section[id]{ scroll-margin-top:112px; }
             <div class="row"><dt>Address</dt><dd>대구 수성구 달구벌대로528길 15 <span class="nw">본관 3층 306호</span><small>수성대학교 안쪽으로 끝까지 들어오셔서 본관 3층으로 오시면 됩니다.</small></dd></div>
             <div class="row"><dt>Subway</dt><dd>담티역 2번 출구에서 <span class="nw">877m</span></dd></div>
             <div class="row"><dt>Hours</dt><dd>24시간 영업 · 연중무휴</dd></div>
-            <div class="row"><dt>Service</dt><dd>방문접수/출장, 예약, 주차</dd></div>
+            <div class="row"><dt>Amenities</dt><dd>방문접수/출장, 예약, 주차</dd></div>
           </dl>
           <div class="btns" style="margin-top:22px">
             <a class="btn line" href="https://map.naver.com/p/entry/place/1798271065" target="_blank" rel="noopener">네이버 지도</a>
@@ -501,18 +505,29 @@ section[id]{ scroll-margin-top:112px; }
     works.forEach(function(li){ var on=(f==='all' || li.getAttribute('data-k')===f); li.hidden=!on; if(on){ li.style.setProperty('--d','0s'); show(li); } });
   }); });
 
-  /* 유튜브 · 화면에 들어오면 무음 자동재생 · 누르면 소리 켜고 재생(라트리 방식) */
+  /* 유튜브 · 화면에 들어오면 무음 자동재생 + 「소리 켜고 보기」 버튼 · 누르면 소리 있는 영상으로 바꿔 처음부터(라트리 방식 · R-81) */
   var yt=document.getElementById('yt');
   if(yt){
-    var vid=yt.getAttribute('data-id'), ytOn=false;
-    function ytLoad(muted){ if(ytOn) return; ytOn=true;
-      var f=document.createElement('iframe');
-      f.src='https://www.youtube-nocookie.com/embed/'+vid+'?rel=0&playsinline=1&autoplay=1'+(muted ? '&mute=1&loop=1&playlist='+vid : '');
-      f.title='유럽미장 핵심포인트 완전 정복해봤슴다 · TPA디자인 유튜브'; f.allow='autoplay; encrypted-media; picture-in-picture'; f.setAttribute('allowfullscreen','');
-      yt.appendChild(f); yt.removeAttribute('role'); yt.removeAttribute('tabindex');
+    var vid=yt.getAttribute('data-id'), ytMode='', ytFrame=null, ytBtn=null;
+    function ytSrc(muted){ return 'https://www.youtube-nocookie.com/embed/'+vid+'?rel=0&playsinline=1&autoplay=1'+(muted ? '&mute=1&loop=1&playlist='+vid : ''); }
+    function ytLoad(muted){
+      if(ytMode==='sound' || (muted && ytMode)) return;
+      if(!ytFrame){
+        ytFrame=document.createElement('iframe');
+        ytFrame.title='유럽미장 핵심포인트 완전 정복해봤슴다 · TPA디자인 유튜브'; ytFrame.allow='autoplay; encrypted-media; picture-in-picture'; ytFrame.setAttribute('allowfullscreen','');
+        yt.appendChild(ytFrame); yt.removeAttribute('role'); yt.removeAttribute('tabindex'); yt.removeAttribute('aria-label');
+      }
+      ytFrame.src=ytSrc(muted); ytMode=muted ? 'muted' : 'sound';
+      if(muted && !ytBtn){
+        ytBtn=document.createElement('button'); ytBtn.type='button'; ytBtn.className='yt-sound';
+        ytBtn.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg>소리 켜고 보기';
+        ytBtn.addEventListener('click',function(e){ e.stopPropagation(); ytLoad(false); });
+        yt.appendChild(ytBtn);
+      }
+      if(!muted && ytBtn){ ytBtn.remove(); ytBtn=null; }
     }
-    yt.addEventListener('click',function(){ ytLoad(false); });
-    yt.addEventListener('keydown',function(e){ if(e.key==='Enter' || e.key===' '){ e.preventDefault(); ytLoad(false); } });
+    yt.addEventListener('click',function(){ if(!ytMode){ ytLoad(false); } });
+    yt.addEventListener('keydown',function(e){ if(!ytMode && (e.key==='Enter' || e.key===' ')){ e.preventDefault(); ytLoad(false); } });
     if('IntersectionObserver' in window){
       var yio=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ ytLoad(true); yio.disconnect(); } }); }, {threshold:.4});
       yio.observe(yt);
