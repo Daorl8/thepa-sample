@@ -169,6 +169,7 @@ section[id]{ scroll-margin-top:112px; }
 .yt-sound{ position:absolute; left:14px; bottom:14px; z-index:4; display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:.5em 1em; background:#fff; color:var(--ink); border:1.5px solid var(--ink); border-radius:var(--r); font-size:.88rem; font-weight:700; cursor:pointer; }
 .yt-sound svg{ width:16px; height:16px; }
 @media (hover:hover){ .yt-sound:hover{ background:var(--ink); color:#fff; } }
+.yt-sound:focus-visible{ outline-color:#fff; }
 .yt-cap{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 16px; margin-top:12px; font-size:.9rem; color:var(--soft); }
 .yt-cap b{ color:var(--ink); font-weight:600; }
 .yt-cap a{ text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:3px; }
@@ -512,6 +513,7 @@ section[id]{ scroll-margin-top:112px; }
     function ytSrc(muted){ return 'https://www.youtube-nocookie.com/embed/'+vid+'?rel=0&playsinline=1&autoplay=1'+(muted ? '&mute=1&loop=1&playlist='+vid : ''); }
     function ytLoad(muted){
       if(ytMode==='sound' || (muted && ytMode)) return;
+      var hadFocus=(document.activeElement===yt) || (!!ytBtn && document.activeElement===ytBtn);
       if(!ytFrame){
         ytFrame=document.createElement('iframe');
         ytFrame.title='유럽미장 핵심포인트 완전 정복해봤슴다 · TPA디자인 유튜브'; ytFrame.allow='autoplay; encrypted-media; picture-in-picture'; ytFrame.setAttribute('allowfullscreen','');
@@ -522,9 +524,11 @@ section[id]{ scroll-margin-top:112px; }
         ytBtn=document.createElement('button'); ytBtn.type='button'; ytBtn.className='yt-sound';
         ytBtn.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg>소리 켜고 보기';
         ytBtn.addEventListener('click',function(e){ e.stopPropagation(); ytLoad(false); });
-        yt.appendChild(ytBtn);
+        yt.insertBefore(ytBtn, ytFrame);
+        if(hadFocus){ ytBtn.focus(); }
       }
       if(!muted && ytBtn){ ytBtn.remove(); ytBtn=null; }
+      if(!muted && hadFocus){ ytFrame.focus(); }
     }
     yt.addEventListener('click',function(){ if(!ytMode){ ytLoad(false); } });
     yt.addEventListener('keydown',function(e){ if(!ytMode && (e.key==='Enter' || e.key===' ')){ e.preventDefault(); ytLoad(false); } });
